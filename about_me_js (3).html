@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me JS</title>
+</head>
+<body style="font-family: Arial, sans-serif; background:#4b0082; color:white; text-align:center; padding:20px;">
+    <h1 id="infoText" style="color:#333;">Click the button to learn about me!</h1>
+
+    
+
+    <button style="background:gold; color:#4b0082; padding:12px 24px; border:none; border-radius:8px; font-size:18px; font-weight:bold; cursor:pointer; box-shadow:0 0 10px rgba(255,215,0,0.7); transition:0.3s;" onmouseover="this.style.boxShadow='0 0 20px gold'" onmouseout="this.style.boxShadow='0 0 10px rgba(255,215,0,0.7)'" onclick="showInfo()">Show Info</button>
+
+    <script>
+        // Variables
+        const name = "Brandon Cervantes";
+        let age = 20;
+        const hobby = "building model kits and game dev";
+
+        function showInfo() {
+            // Alert or console message
+            alert("Hello! My name is " + name + " and I enjoy " + hobby + ".");
+
+            // If/else example
+            if (age >= 18) {
+                console.log("You are an adult.");
+            } else {
+                console.log("You are a minor.");
+            }
+
+            // Change page text
+            document.getElementById("infoText").innerHTML =
+                "My name is Brandon Cervantes and my hobbies are building model kits and game dev.";
+        }
+    </script>
+</body>
+</html>
